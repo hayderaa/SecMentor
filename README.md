@@ -55,4 +55,4 @@ Contributions and constructive feedback are welcome. Please open an issue before
 
 ## License
 
-A license has not been selected yet. Until a license file is added, standard copyright applies and reuse is not granted. The project owner should choose and add an open-source license before accepting code contributions or describing the repository as licensed open source.
+SecMentor is licensed under the [MIT License](LICENSE).
