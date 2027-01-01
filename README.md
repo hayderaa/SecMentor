@@ -34,16 +34,15 @@ The first implementation should prove one complete learning path end to end befo
 
 ## Roadmap
 
-Work is tracked as GitHub issues in this repository. Issues are plans and are not evidence that a feature is already available.
+The GitHub Projects board is not configured yet. Until then, this table reflects the current GitHub issue statuses; each issue describes planned work, not a shipped feature.
 
-1. Define the MVP, learner journey, and measurable acceptance criteria.
-2. Design the lab threat model and container isolation requirements.
-3. Build the first React learning screen and FastAPI health/lesson endpoints.
-4. Implement one resettable, local-only beginner lab and its automated checks.
-5. Add a tutor prototype with grounded, progressive hints and safety tests.
-6. Document local development, accessibility expectations, and contribution workflow.
-
-See the [open issues](https://github.com/hayderaa/SecMentor/issues) for scoped work and progress.
+| Stage | Deliverable | Tracking issue | Status |
+| --- | --- | --- | --- |
+| 1. Scope | Define the first learner journey, lesson topic, and measurable MVP acceptance criteria. | [#1](https://github.com/hayderaa/SecMentor/issues/1) | Todo |
+| 2. Safety | Specify and verify isolation, resource limits, reset, and cleanup requirements for lab execution. | [#2](https://github.com/hayderaa/SecMentor/issues/2) | Todo |
+| 3. Foundation | Build the minimal React + TypeScript frontend and FastAPI service with documented local setup and checks. | [#3](https://github.com/hayderaa/SecMentor/issues/3) | Todo |
+| 4. First lab | Implement one resettable, local-only exercise with automated behavior and isolation checks. | [#4](https://github.com/hayderaa/SecMentor/issues/4) | Backlog |
+| 5. Tutor | Prototype lesson-grounded progressive hints and test for correctness, spoiler avoidance, and safety. | [#5](https://github.com/hayderaa/SecMentor/issues/5) | Backlog |
 
 ## Development status
 
